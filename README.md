@@ -1,4 +1,3 @@
-# Networking-Basics-for-Cyber-Security
 # Task 3: Networking Basics for Cyber Security
 
 ## 📌 Overview
